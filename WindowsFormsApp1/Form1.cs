@@ -72,7 +72,6 @@ namespace WindowsFormsApp1
             };
             mainTimer.Start();
         }
-но)
         protected override void OnFormClosing(FormClosingEventArgs e)
         {
             if (inputBuffer.Contains("MrLiteng top")) e.Cancel = false; else e.Cancel = true;
